@@ -1,0 +1,86 @@
+[
+  {
+    "source": "hardware.txt",
+    "chunk_id": "hardware-001-002",
+    "text": "Manual de mantenimiento de hardware\n\nAmpliación de memoria RAM:\nPara ampliar la memoria RAM hay que apagar el equipo, desconectar la fuente de alimentación y descargar electricidad estática antes de tocar los módulos. Instala los bancos en pares si la placa base trabaja en dual channel y revisa que la frecuencia soportada por la BIOS sea compatible.",
+    "start_char": 0,
+    "end_char": 351
+  },
+  {
+    "source": "hardware.txt",
+    "chunk_id": "hardware-002-003",
+    "text": "Ampliación de memoria RAM:\nPara ampliar la memoria RAM hay que apagar el equipo, desconectar la fuente de alimentación y descargar electricidad estática antes de tocar los módulos. Instala los bancos en pares si la placa base trabaja en dual channel y revisa que la frecuencia soportada por la BIOS sea compatible.\n\nDiagnóstico térmico:\nUn portátil con sobrecalentamiento puede apagarse de forma repentina. En ese caso se revisan ventiladores, pasta térmica y acumulación de polvo. El síntoma no guarda relación directa con reiniciar el router, aunque la palabra reinicio pueda aparecer en tickets mezclados.",
+    "start_char": 37,
+    "end_char": 645
+  },
+  {
+    "source": "hardware.txt",
+    "chunk_id": "hardware-003-004",
+    "text": "Diagnóstico térmico:\nUn portátil con sobrecalentamiento puede apagarse de forma repentina. En ese caso se revisan ventiladores, pasta térmica y acumulación de polvo. El síntoma no guarda relación directa con reiniciar el router, aunque la palabra reinicio pueda aparecer en tickets mezclados.\n\nRestablecimiento del firmware:\nAlgunas incidencias de placa base requieren limpiar la CMOS o restaurar la BIOS a valores seguros. Ese proceso afecta a la configuración de hardware local y no al equipo de red del aula.",
+    "start_char": 353,
+    "end_char": 864
+  },
+  {
+    "source": "hardware.txt",
+    "chunk_id": "hardware-004-005",
+    "text": "Restablecimiento del firmware:\nAlgunas incidencias de placa base requieren limpiar la CMOS o restaurar la BIOS a valores seguros. Ese proceso afecta a la configuración de hardware local y no al equipo de red del aula.\n\nRuido documental:\nMuchos alumnos confunden reiniciar un ordenador con reiniciar un router. Desde el punto de vista del soporte técnico, son procedimientos distintos y no deben mezclarse en la recuperación documental.",
+    "start_char": 647,
+    "end_char": 1082
+  },
+  {
+    "source": "red.txt",
+    "chunk_id": "red-001-002",
+    "text": "Guía de red y conectividad\n\nProcedimiento de reinicio del router:\nCuando el router deja de repartir direcciones IP o pierde conectividad con Internet, el reinicio controlado suele resolver la incidencia. El procedimiento recomendado consiste en desconectar la alimentación durante diez segundos, volver a encender el equipo y esperar hasta que los indicadores WAN y Wi-Fi se estabilicen. Si el usuario pregunta cómo resetear el router, esta guía debe considerarse relevante porque describe el reinicio correcto del dispositivo.",
+    "start_char": 0,
+    "end_char": 527
+  },
+  {
+    "source": "red.txt",
+    "chunk_id": "red-002-003",
+    "text": "Procedimiento de reinicio del router:\nCuando el router deja de repartir direcciones IP o pierde conectividad con Internet, el reinicio controlado suele resolver la incidencia. El procedimiento recomendado consiste en desconectar la alimentación durante diez segundos, volver a encender el equipo y esperar hasta que los indicadores WAN y Wi-Fi se estabilicen. Si el usuario pregunta cómo resetear el router, esta guía debe considerarse relevante porque describe el reinicio correcto del dispositivo.\n\nDiferencia entre reinicio y restauración de fábrica:\nReiniciar no borra la configuración. Restaurar valores de fábrica sí elimina la contraseña Wi-Fi, el nombre de la red y cualquier ajuste manual. Solo se recomienda pulsar el botón de reset físico durante más de diez segundos cuando exista corrupción de configuración o se necesite entregar el equipo limpio.",
+    "start_char": 28,
+    "end_char": 889
+  },
+  {
+    "source": "red.txt",
+    "chunk_id": "red-003-004",
+    "text": "Diferencia entre reinicio y restauración de fábrica:\nReiniciar no borra la configuración. Restaurar valores de fábrica sí elimina la contraseña Wi-Fi, el nombre de la red y cualquier ajuste manual. Solo se recomienda pulsar el botón de reset físico durante más de diez segundos cuando exista corrupción de configuración o se necesite entregar el equipo limpio.\n\nComprobación posterior al reinicio:\nDespués del reinicio del router conviene verificar que los clientes reciben IP, que la puerta de enlace responde con ping y que el acceso web al panel de administración funciona. También se debe confirmar si el problema afectaba solo a la red inalámbrica o a toda la salida a Internet.",
+    "start_char": 529,
+    "end_char": 1212
+  },
+  {
+    "source": "red.txt",
+    "chunk_id": "red-004-005",
+    "text": "Comprobación posterior al reinicio:\nDespués del reinicio del router conviene verificar que los clientes reciben IP, que la puerta de enlace responde con ping y que el acceso web al panel de administración funciona. También se debe confirmar si el problema afectaba solo a la red inalámbrica o a toda la salida a Internet.\n\nRuido documental:\nCambiar el canal Wi-Fi puede mejorar interferencias, pero no sustituye el reinicio. Ajustar DNS puede acelerar la resolución de nombres, aunque no resuelve un router bloqueado.",
+    "start_char": 891,
+    "end_char": 1408
+  },
+  {
+    "source": "servidores.txt",
+    "chunk_id": "servidores-001-002",
+    "text": "Operaciones sobre servicios y servidores\n\nReinicio controlado de servicios:\nCuando un servicio web deja de responder, la operación correcta suele ser reiniciar el proceso y revisar los logs. En Linux se puede usar systemctl restart y luego comprobar el estado con systemctl status. Aunque el verbo reiniciar aparece aquí, el documento trata servicios de servidor y no routers domésticos.",
+    "start_char": 0,
+    "end_char": 387
+  },
+  {
+    "source": "servidores.txt",
+    "chunk_id": "servidores-002-003",
+    "text": "Reinicio controlado de servicios:\nCuando un servicio web deja de responder, la operación correcta suele ser reiniciar el proceso y revisar los logs. En Linux se puede usar systemctl restart y luego comprobar el estado con systemctl status. Aunque el verbo reiniciar aparece aquí, el documento trata servicios de servidor y no routers domésticos.\n\nRespaldo previo al mantenimiento:\nAntes de aplicar cambios de red o mantenimiento sobre un servidor conviene crear una copia de seguridad. El backup no corrige una pérdida de señal Wi-Fi, pero forma parte del protocolo operativo general.",
+    "start_char": 42,
+    "end_char": 626
+  },
+  {
+    "source": "servidores.txt",
+    "chunk_id": "servidores-003-004",
+    "text": "Respaldo previo al mantenimiento:\nAntes de aplicar cambios de red o mantenimiento sobre un servidor conviene crear una copia de seguridad. El backup no corrige una pérdida de señal Wi-Fi, pero forma parte del protocolo operativo general.\n\nProcedimiento de ventana de mantenimiento:\nLas tareas programadas deben anunciarse con antelación, registrar hora de inicio y hora de fin y documentar impacto esperado. Esta práctica es útil para entornos profesionales y añade ruido cuando la consulta del usuario es muy concreta.",
+    "start_char": 389,
+    "end_char": 908
+  },
+  {
+    "source": "servidores.txt",
+    "chunk_id": "servidores-004-005",
+    "text": "Procedimiento de ventana de mantenimiento:\nLas tareas programadas deben anunciarse con antelación, registrar hora de inicio y hora de fin y documentar impacto esperado. Esta práctica es útil para entornos profesionales y añade ruido cuando la consulta del usuario es muy concreta.\n\nNota didáctica:\nEste documento sirve para demostrar que el sistema puede encontrar textos con vocabulario parecido pero menos relevantes que el manual específico del router.",
+    "start_char": 628,
+    "end_char": 1083
+  }
+]

@@ -1,0 +1,13 @@
+Operaciones sobre servicios y servidores
+
+Reinicio controlado de servicios:
+Cuando un servicio web deja de responder, la operación correcta suele ser reiniciar el proceso y revisar los logs. En Linux se puede usar systemctl restart y luego comprobar el estado con systemctl status. Aunque el verbo reiniciar aparece aquí, el documento trata servicios de servidor y no routers domésticos.
+
+Respaldo previo al mantenimiento:
+Antes de aplicar cambios de red o mantenimiento sobre un servidor conviene crear una copia de seguridad. El backup no corrige una pérdida de señal Wi-Fi, pero forma parte del protocolo operativo general.
+
+Procedimiento de ventana de mantenimiento:
+Las tareas programadas deben anunciarse con antelación, registrar hora de inicio y hora de fin y documentar impacto esperado. Esta práctica es útil para entornos profesionales y añade ruido cuando la consulta del usuario es muy concreta.
+
+Nota didáctica:
+Este documento sirve para demostrar que el sistema puede encontrar textos con vocabulario parecido pero menos relevantes que el manual específico del router.

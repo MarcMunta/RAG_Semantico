@@ -1,0 +1,347 @@
+{
+  "literal_router": {
+    "question": "¿Cómo reseteo el router?",
+    "models": {
+      "mini_lm": {
+        "label": "MiniLM multilingüe",
+        "results": [
+          {
+            "rank": 1,
+            "source": "red.txt",
+            "chunk_id": "red-002-003",
+            "text": "Procedimiento de reinicio del router:\nCuando el router deja de repartir direcciones IP o pierde conectividad con Internet, el reinicio controlado suele resolver la incidencia. El procedimiento recomendado consiste en desconectar la alimentación durante diez segundos, volver a encender el equipo y esperar hasta que los indicadores WAN y Wi-Fi se estabilicen. Si el usuario pregunta cómo resetear el router, esta guía debe considerarse relevante porque describe el reinicio correcto del dispositivo.\n\nDiferencia entre reinicio y restauración de fábrica:\nReiniciar no borra la configuración. Restaurar valores de fábrica sí elimina la contraseña Wi-Fi, el nombre de la red y cualquier ajuste manual. Solo se recomienda pulsar el botón de reset físico durante más de diez segundos cuando exista corrupción de configuración o se necesite entregar el equipo limpio.",
+            "score": 0.7205,
+            "similarity_percent": 72.05,
+            "start_char": 28,
+            "end_char": 889
+          },
+          {
+            "rank": 2,
+            "source": "red.txt",
+            "chunk_id": "red-001-002",
+            "text": "Guía de red y conectividad\n\nProcedimiento de reinicio del router:\nCuando el router deja de repartir direcciones IP o pierde conectividad con Internet, el reinicio controlado suele resolver la incidencia. El procedimiento recomendado consiste en desconectar la alimentación durante diez segundos, volver a encender el equipo y esperar hasta que los indicadores WAN y Wi-Fi se estabilicen. Si el usuario pregunta cómo resetear el router, esta guía debe considerarse relevante porque describe el reinicio correcto del dispositivo.",
+            "score": 0.6898,
+            "similarity_percent": 68.98,
+            "start_char": 0,
+            "end_char": 527
+          },
+          {
+            "rank": 3,
+            "source": "red.txt",
+            "chunk_id": "red-004-005",
+            "text": "Comprobación posterior al reinicio:\nDespués del reinicio del router conviene verificar que los clientes reciben IP, que la puerta de enlace responde con ping y que el acceso web al panel de administración funciona. También se debe confirmar si el problema afectaba solo a la red inalámbrica o a toda la salida a Internet.\n\nRuido documental:\nCambiar el canal Wi-Fi puede mejorar interferencias, pero no sustituye el reinicio. Ajustar DNS puede acelerar la resolución de nombres, aunque no resuelve un router bloqueado.",
+            "score": 0.5473,
+            "similarity_percent": 54.73,
+            "start_char": 891,
+            "end_char": 1408
+          },
+          {
+            "rank": 4,
+            "source": "red.txt",
+            "chunk_id": "red-003-004",
+            "text": "Diferencia entre reinicio y restauración de fábrica:\nReiniciar no borra la configuración. Restaurar valores de fábrica sí elimina la contraseña Wi-Fi, el nombre de la red y cualquier ajuste manual. Solo se recomienda pulsar el botón de reset físico durante más de diez segundos cuando exista corrupción de configuración o se necesite entregar el equipo limpio.\n\nComprobación posterior al reinicio:\nDespués del reinicio del router conviene verificar que los clientes reciben IP, que la puerta de enlace responde con ping y que el acceso web al panel de administración funciona. También se debe confirmar si el problema afectaba solo a la red inalámbrica o a toda la salida a Internet.",
+            "score": 0.4864,
+            "similarity_percent": 48.64,
+            "start_char": 529,
+            "end_char": 1212
+          },
+          {
+            "rank": 5,
+            "source": "servidores.txt",
+            "chunk_id": "servidores-002-003",
+            "text": "Reinicio controlado de servicios:\nCuando un servicio web deja de responder, la operación correcta suele ser reiniciar el proceso y revisar los logs. En Linux se puede usar systemctl restart y luego comprobar el estado con systemctl status. Aunque el verbo reiniciar aparece aquí, el documento trata servicios de servidor y no routers domésticos.\n\nRespaldo previo al mantenimiento:\nAntes de aplicar cambios de red o mantenimiento sobre un servidor conviene crear una copia de seguridad. El backup no corrige una pérdida de señal Wi-Fi, pero forma parte del protocolo operativo general.",
+            "score": 0.3615,
+            "similarity_percent": 36.15,
+            "start_char": 42,
+            "end_char": 626
+          }
+        ]
+      },
+      "e5_small": {
+        "label": "E5 multilingüe small",
+        "results": [
+          {
+            "rank": 1,
+            "source": "red.txt",
+            "chunk_id": "red-002-003",
+            "text": "Procedimiento de reinicio del router:\nCuando el router deja de repartir direcciones IP o pierde conectividad con Internet, el reinicio controlado suele resolver la incidencia. El procedimiento recomendado consiste en desconectar la alimentación durante diez segundos, volver a encender el equipo y esperar hasta que los indicadores WAN y Wi-Fi se estabilicen. Si el usuario pregunta cómo resetear el router, esta guía debe considerarse relevante porque describe el reinicio correcto del dispositivo.\n\nDiferencia entre reinicio y restauración de fábrica:\nReiniciar no borra la configuración. Restaurar valores de fábrica sí elimina la contraseña Wi-Fi, el nombre de la red y cualquier ajuste manual. Solo se recomienda pulsar el botón de reset físico durante más de diez segundos cuando exista corrupción de configuración o se necesite entregar el equipo limpio.",
+            "score": 0.9007,
+            "similarity_percent": 90.07,
+            "start_char": 28,
+            "end_char": 889
+          },
+          {
+            "rank": 2,
+            "source": "red.txt",
+            "chunk_id": "red-001-002",
+            "text": "Guía de red y conectividad\n\nProcedimiento de reinicio del router:\nCuando el router deja de repartir direcciones IP o pierde conectividad con Internet, el reinicio controlado suele resolver la incidencia. El procedimiento recomendado consiste en desconectar la alimentación durante diez segundos, volver a encender el equipo y esperar hasta que los indicadores WAN y Wi-Fi se estabilicen. Si el usuario pregunta cómo resetear el router, esta guía debe considerarse relevante porque describe el reinicio correcto del dispositivo.",
+            "score": 0.893,
+            "similarity_percent": 89.3,
+            "start_char": 0,
+            "end_char": 527
+          },
+          {
+            "rank": 3,
+            "source": "red.txt",
+            "chunk_id": "red-003-004",
+            "text": "Diferencia entre reinicio y restauración de fábrica:\nReiniciar no borra la configuración. Restaurar valores de fábrica sí elimina la contraseña Wi-Fi, el nombre de la red y cualquier ajuste manual. Solo se recomienda pulsar el botón de reset físico durante más de diez segundos cuando exista corrupción de configuración o se necesite entregar el equipo limpio.\n\nComprobación posterior al reinicio:\nDespués del reinicio del router conviene verificar que los clientes reciben IP, que la puerta de enlace responde con ping y que el acceso web al panel de administración funciona. También se debe confirmar si el problema afectaba solo a la red inalámbrica o a toda la salida a Internet.",
+            "score": 0.886,
+            "similarity_percent": 88.6,
+            "start_char": 529,
+            "end_char": 1212
+          },
+          {
+            "rank": 4,
+            "source": "red.txt",
+            "chunk_id": "red-004-005",
+            "text": "Comprobación posterior al reinicio:\nDespués del reinicio del router conviene verificar que los clientes reciben IP, que la puerta de enlace responde con ping y que el acceso web al panel de administración funciona. También se debe confirmar si el problema afectaba solo a la red inalámbrica o a toda la salida a Internet.\n\nRuido documental:\nCambiar el canal Wi-Fi puede mejorar interferencias, pero no sustituye el reinicio. Ajustar DNS puede acelerar la resolución de nombres, aunque no resuelve un router bloqueado.",
+            "score": 0.8748,
+            "similarity_percent": 87.48,
+            "start_char": 891,
+            "end_char": 1408
+          },
+          {
+            "rank": 5,
+            "source": "hardware.txt",
+            "chunk_id": "hardware-004-005",
+            "text": "Restablecimiento del firmware:\nAlgunas incidencias de placa base requieren limpiar la CMOS o restaurar la BIOS a valores seguros. Ese proceso afecta a la configuración de hardware local y no al equipo de red del aula.\n\nRuido documental:\nMuchos alumnos confunden reiniciar un ordenador con reiniciar un router. Desde el punto de vista del soporte técnico, son procedimientos distintos y no deben mezclarse en la recuperación documental.",
+            "score": 0.8645,
+            "similarity_percent": 86.45,
+            "start_char": 647,
+            "end_char": 1082
+          }
+        ]
+      }
+    }
+  },
+  "sinonimos_router": {
+    "question": "¿Qué hago si el router se queda bloqueado y necesito reiniciarlo?",
+    "models": {
+      "mini_lm": {
+        "label": "MiniLM multilingüe",
+        "results": [
+          {
+            "rank": 1,
+            "source": "red.txt",
+            "chunk_id": "red-002-003",
+            "text": "Procedimiento de reinicio del router:\nCuando el router deja de repartir direcciones IP o pierde conectividad con Internet, el reinicio controlado suele resolver la incidencia. El procedimiento recomendado consiste en desconectar la alimentación durante diez segundos, volver a encender el equipo y esperar hasta que los indicadores WAN y Wi-Fi se estabilicen. Si el usuario pregunta cómo resetear el router, esta guía debe considerarse relevante porque describe el reinicio correcto del dispositivo.\n\nDiferencia entre reinicio y restauración de fábrica:\nReiniciar no borra la configuración. Restaurar valores de fábrica sí elimina la contraseña Wi-Fi, el nombre de la red y cualquier ajuste manual. Solo se recomienda pulsar el botón de reset físico durante más de diez segundos cuando exista corrupción de configuración o se necesite entregar el equipo limpio.",
+            "score": 0.7171,
+            "similarity_percent": 71.71,
+            "start_char": 28,
+            "end_char": 889
+          },
+          {
+            "rank": 2,
+            "source": "red.txt",
+            "chunk_id": "red-001-002",
+            "text": "Guía de red y conectividad\n\nProcedimiento de reinicio del router:\nCuando el router deja de repartir direcciones IP o pierde conectividad con Internet, el reinicio controlado suele resolver la incidencia. El procedimiento recomendado consiste en desconectar la alimentación durante diez segundos, volver a encender el equipo y esperar hasta que los indicadores WAN y Wi-Fi se estabilicen. Si el usuario pregunta cómo resetear el router, esta guía debe considerarse relevante porque describe el reinicio correcto del dispositivo.",
+            "score": 0.7083,
+            "similarity_percent": 70.83,
+            "start_char": 0,
+            "end_char": 527
+          },
+          {
+            "rank": 3,
+            "source": "red.txt",
+            "chunk_id": "red-004-005",
+            "text": "Comprobación posterior al reinicio:\nDespués del reinicio del router conviene verificar que los clientes reciben IP, que la puerta de enlace responde con ping y que el acceso web al panel de administración funciona. También se debe confirmar si el problema afectaba solo a la red inalámbrica o a toda la salida a Internet.\n\nRuido documental:\nCambiar el canal Wi-Fi puede mejorar interferencias, pero no sustituye el reinicio. Ajustar DNS puede acelerar la resolución de nombres, aunque no resuelve un router bloqueado.",
+            "score": 0.6092,
+            "similarity_percent": 60.92,
+            "start_char": 891,
+            "end_char": 1408
+          },
+          {
+            "rank": 4,
+            "source": "red.txt",
+            "chunk_id": "red-003-004",
+            "text": "Diferencia entre reinicio y restauración de fábrica:\nReiniciar no borra la configuración. Restaurar valores de fábrica sí elimina la contraseña Wi-Fi, el nombre de la red y cualquier ajuste manual. Solo se recomienda pulsar el botón de reset físico durante más de diez segundos cuando exista corrupción de configuración o se necesite entregar el equipo limpio.\n\nComprobación posterior al reinicio:\nDespués del reinicio del router conviene verificar que los clientes reciben IP, que la puerta de enlace responde con ping y que el acceso web al panel de administración funciona. También se debe confirmar si el problema afectaba solo a la red inalámbrica o a toda la salida a Internet.",
+            "score": 0.4887,
+            "similarity_percent": 48.87,
+            "start_char": 529,
+            "end_char": 1212
+          },
+          {
+            "rank": 5,
+            "source": "hardware.txt",
+            "chunk_id": "hardware-003-004",
+            "text": "Diagnóstico térmico:\nUn portátil con sobrecalentamiento puede apagarse de forma repentina. En ese caso se revisan ventiladores, pasta térmica y acumulación de polvo. El síntoma no guarda relación directa con reiniciar el router, aunque la palabra reinicio pueda aparecer en tickets mezclados.\n\nRestablecimiento del firmware:\nAlgunas incidencias de placa base requieren limpiar la CMOS o restaurar la BIOS a valores seguros. Ese proceso afecta a la configuración de hardware local y no al equipo de red del aula.",
+            "score": 0.4411,
+            "similarity_percent": 44.11,
+            "start_char": 353,
+            "end_char": 864
+          }
+        ]
+      },
+      "e5_small": {
+        "label": "E5 multilingüe small",
+        "results": [
+          {
+            "rank": 1,
+            "source": "red.txt",
+            "chunk_id": "red-004-005",
+            "text": "Comprobación posterior al reinicio:\nDespués del reinicio del router conviene verificar que los clientes reciben IP, que la puerta de enlace responde con ping y que el acceso web al panel de administración funciona. También se debe confirmar si el problema afectaba solo a la red inalámbrica o a toda la salida a Internet.\n\nRuido documental:\nCambiar el canal Wi-Fi puede mejorar interferencias, pero no sustituye el reinicio. Ajustar DNS puede acelerar la resolución de nombres, aunque no resuelve un router bloqueado.",
+            "score": 0.8842,
+            "similarity_percent": 88.42,
+            "start_char": 891,
+            "end_char": 1408
+          },
+          {
+            "rank": 2,
+            "source": "red.txt",
+            "chunk_id": "red-002-003",
+            "text": "Procedimiento de reinicio del router:\nCuando el router deja de repartir direcciones IP o pierde conectividad con Internet, el reinicio controlado suele resolver la incidencia. El procedimiento recomendado consiste en desconectar la alimentación durante diez segundos, volver a encender el equipo y esperar hasta que los indicadores WAN y Wi-Fi se estabilicen. Si el usuario pregunta cómo resetear el router, esta guía debe considerarse relevante porque describe el reinicio correcto del dispositivo.\n\nDiferencia entre reinicio y restauración de fábrica:\nReiniciar no borra la configuración. Restaurar valores de fábrica sí elimina la contraseña Wi-Fi, el nombre de la red y cualquier ajuste manual. Solo se recomienda pulsar el botón de reset físico durante más de diez segundos cuando exista corrupción de configuración o se necesite entregar el equipo limpio.",
+            "score": 0.8801,
+            "similarity_percent": 88.01,
+            "start_char": 28,
+            "end_char": 889
+          },
+          {
+            "rank": 3,
+            "source": "red.txt",
+            "chunk_id": "red-003-004",
+            "text": "Diferencia entre reinicio y restauración de fábrica:\nReiniciar no borra la configuración. Restaurar valores de fábrica sí elimina la contraseña Wi-Fi, el nombre de la red y cualquier ajuste manual. Solo se recomienda pulsar el botón de reset físico durante más de diez segundos cuando exista corrupción de configuración o se necesite entregar el equipo limpio.\n\nComprobación posterior al reinicio:\nDespués del reinicio del router conviene verificar que los clientes reciben IP, que la puerta de enlace responde con ping y que el acceso web al panel de administración funciona. También se debe confirmar si el problema afectaba solo a la red inalámbrica o a toda la salida a Internet.",
+            "score": 0.8788,
+            "similarity_percent": 87.88,
+            "start_char": 529,
+            "end_char": 1212
+          },
+          {
+            "rank": 4,
+            "source": "red.txt",
+            "chunk_id": "red-001-002",
+            "text": "Guía de red y conectividad\n\nProcedimiento de reinicio del router:\nCuando el router deja de repartir direcciones IP o pierde conectividad con Internet, el reinicio controlado suele resolver la incidencia. El procedimiento recomendado consiste en desconectar la alimentación durante diez segundos, volver a encender el equipo y esperar hasta que los indicadores WAN y Wi-Fi se estabilicen. Si el usuario pregunta cómo resetear el router, esta guía debe considerarse relevante porque describe el reinicio correcto del dispositivo.",
+            "score": 0.8746,
+            "similarity_percent": 87.46,
+            "start_char": 0,
+            "end_char": 527
+          },
+          {
+            "rank": 5,
+            "source": "hardware.txt",
+            "chunk_id": "hardware-004-005",
+            "text": "Restablecimiento del firmware:\nAlgunas incidencias de placa base requieren limpiar la CMOS o restaurar la BIOS a valores seguros. Ese proceso afecta a la configuración de hardware local y no al equipo de red del aula.\n\nRuido documental:\nMuchos alumnos confunden reiniciar un ordenador con reiniciar un router. Desde el punto de vista del soporte técnico, son procedimientos distintos y no deben mezclarse en la recuperación documental.",
+            "score": 0.8675,
+            "similarity_percent": 86.75,
+            "start_char": 647,
+            "end_char": 1082
+          }
+        ]
+      }
+    }
+  },
+  "hardware_ram": {
+    "question": "¿Cómo amplío la RAM del equipo?",
+    "models": {
+      "mini_lm": {
+        "label": "MiniLM multilingüe",
+        "results": [
+          {
+            "rank": 1,
+            "source": "hardware.txt",
+            "chunk_id": "hardware-001-002",
+            "text": "Manual de mantenimiento de hardware\n\nAmpliación de memoria RAM:\nPara ampliar la memoria RAM hay que apagar el equipo, desconectar la fuente de alimentación y descargar electricidad estática antes de tocar los módulos. Instala los bancos en pares si la placa base trabaja en dual channel y revisa que la frecuencia soportada por la BIOS sea compatible.",
+            "score": 0.7379,
+            "similarity_percent": 73.79,
+            "start_char": 0,
+            "end_char": 351
+          },
+          {
+            "rank": 2,
+            "source": "hardware.txt",
+            "chunk_id": "hardware-002-003",
+            "text": "Ampliación de memoria RAM:\nPara ampliar la memoria RAM hay que apagar el equipo, desconectar la fuente de alimentación y descargar electricidad estática antes de tocar los módulos. Instala los bancos en pares si la placa base trabaja en dual channel y revisa que la frecuencia soportada por la BIOS sea compatible.\n\nDiagnóstico térmico:\nUn portátil con sobrecalentamiento puede apagarse de forma repentina. En ese caso se revisan ventiladores, pasta térmica y acumulación de polvo. El síntoma no guarda relación directa con reiniciar el router, aunque la palabra reinicio pueda aparecer en tickets mezclados.",
+            "score": 0.7261,
+            "similarity_percent": 72.61,
+            "start_char": 37,
+            "end_char": 645
+          },
+          {
+            "rank": 3,
+            "source": "hardware.txt",
+            "chunk_id": "hardware-004-005",
+            "text": "Restablecimiento del firmware:\nAlgunas incidencias de placa base requieren limpiar la CMOS o restaurar la BIOS a valores seguros. Ese proceso afecta a la configuración de hardware local y no al equipo de red del aula.\n\nRuido documental:\nMuchos alumnos confunden reiniciar un ordenador con reiniciar un router. Desde el punto de vista del soporte técnico, son procedimientos distintos y no deben mezclarse en la recuperación documental.",
+            "score": 0.1895,
+            "similarity_percent": 18.95,
+            "start_char": 647,
+            "end_char": 1082
+          },
+          {
+            "rank": 4,
+            "source": "hardware.txt",
+            "chunk_id": "hardware-003-004",
+            "text": "Diagnóstico térmico:\nUn portátil con sobrecalentamiento puede apagarse de forma repentina. En ese caso se revisan ventiladores, pasta térmica y acumulación de polvo. El síntoma no guarda relación directa con reiniciar el router, aunque la palabra reinicio pueda aparecer en tickets mezclados.\n\nRestablecimiento del firmware:\nAlgunas incidencias de placa base requieren limpiar la CMOS o restaurar la BIOS a valores seguros. Ese proceso afecta a la configuración de hardware local y no al equipo de red del aula.",
+            "score": 0.1101,
+            "similarity_percent": 11.01,
+            "start_char": 353,
+            "end_char": 864
+          },
+          {
+            "rank": 5,
+            "source": "servidores.txt",
+            "chunk_id": "servidores-003-004",
+            "text": "Respaldo previo al mantenimiento:\nAntes de aplicar cambios de red o mantenimiento sobre un servidor conviene crear una copia de seguridad. El backup no corrige una pérdida de señal Wi-Fi, pero forma parte del protocolo operativo general.\n\nProcedimiento de ventana de mantenimiento:\nLas tareas programadas deben anunciarse con antelación, registrar hora de inicio y hora de fin y documentar impacto esperado. Esta práctica es útil para entornos profesionales y añade ruido cuando la consulta del usuario es muy concreta.",
+            "score": 0.1081,
+            "similarity_percent": 10.81,
+            "start_char": 389,
+            "end_char": 908
+          }
+        ]
+      },
+      "e5_small": {
+        "label": "E5 multilingüe small",
+        "results": [
+          {
+            "rank": 1,
+            "source": "hardware.txt",
+            "chunk_id": "hardware-001-002",
+            "text": "Manual de mantenimiento de hardware\n\nAmpliación de memoria RAM:\nPara ampliar la memoria RAM hay que apagar el equipo, desconectar la fuente de alimentación y descargar electricidad estática antes de tocar los módulos. Instala los bancos en pares si la placa base trabaja en dual channel y revisa que la frecuencia soportada por la BIOS sea compatible.",
+            "score": 0.9067,
+            "similarity_percent": 90.67,
+            "start_char": 0,
+            "end_char": 351
+          },
+          {
+            "rank": 2,
+            "source": "hardware.txt",
+            "chunk_id": "hardware-002-003",
+            "text": "Ampliación de memoria RAM:\nPara ampliar la memoria RAM hay que apagar el equipo, desconectar la fuente de alimentación y descargar electricidad estática antes de tocar los módulos. Instala los bancos en pares si la placa base trabaja en dual channel y revisa que la frecuencia soportada por la BIOS sea compatible.\n\nDiagnóstico térmico:\nUn portátil con sobrecalentamiento puede apagarse de forma repentina. En ese caso se revisan ventiladores, pasta térmica y acumulación de polvo. El síntoma no guarda relación directa con reiniciar el router, aunque la palabra reinicio pueda aparecer en tickets mezclados.",
+            "score": 0.8881,
+            "similarity_percent": 88.81,
+            "start_char": 37,
+            "end_char": 645
+          },
+          {
+            "rank": 3,
+            "source": "hardware.txt",
+            "chunk_id": "hardware-003-004",
+            "text": "Diagnóstico térmico:\nUn portátil con sobrecalentamiento puede apagarse de forma repentina. En ese caso se revisan ventiladores, pasta térmica y acumulación de polvo. El síntoma no guarda relación directa con reiniciar el router, aunque la palabra reinicio pueda aparecer en tickets mezclados.\n\nRestablecimiento del firmware:\nAlgunas incidencias de placa base requieren limpiar la CMOS o restaurar la BIOS a valores seguros. Ese proceso afecta a la configuración de hardware local y no al equipo de red del aula.",
+            "score": 0.8119,
+            "similarity_percent": 81.19,
+            "start_char": 353,
+            "end_char": 864
+          },
+          {
+            "rank": 4,
+            "source": "hardware.txt",
+            "chunk_id": "hardware-004-005",
+            "text": "Restablecimiento del firmware:\nAlgunas incidencias de placa base requieren limpiar la CMOS o restaurar la BIOS a valores seguros. Ese proceso afecta a la configuración de hardware local y no al equipo de red del aula.\n\nRuido documental:\nMuchos alumnos confunden reiniciar un ordenador con reiniciar un router. Desde el punto de vista del soporte técnico, son procedimientos distintos y no deben mezclarse en la recuperación documental.",
+            "score": 0.81,
+            "similarity_percent": 81.0,
+            "start_char": 647,
+            "end_char": 1082
+          },
+          {
+            "rank": 5,
+            "source": "red.txt",
+            "chunk_id": "red-004-005",
+            "text": "Comprobación posterior al reinicio:\nDespués del reinicio del router conviene verificar que los clientes reciben IP, que la puerta de enlace responde con ping y que el acceso web al panel de administración funciona. También se debe confirmar si el problema afectaba solo a la red inalámbrica o a toda la salida a Internet.\n\nRuido documental:\nCambiar el canal Wi-Fi puede mejorar interferencias, pero no sustituye el reinicio. Ajustar DNS puede acelerar la resolución de nombres, aunque no resuelve un router bloqueado.",
+            "score": 0.7987,
+            "similarity_percent": 79.87,
+            "start_char": 891,
+            "end_char": 1408
+          }
+        ]
+      }
+    }
+  }
+}

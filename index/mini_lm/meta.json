@@ -1,0 +1,13 @@
+{
+  "alias": "mini_lm",
+  "label": "MiniLM multilingüe",
+  "model_name": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "document_prefix": "",
+  "query_prefix": "",
+  "built_at": "2026-03-27T17:27:37.032471+00:00",
+  "document_count": 3,
+  "chunk_count": 12,
+  "embedding_dimension": 384,
+  "chunk_size": 450,
+  "chunk_overlap": 80
+}

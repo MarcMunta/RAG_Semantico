@@ -1,0 +1,13 @@
+{
+  "alias": "e5_small",
+  "label": "E5 multilingüe small",
+  "model_name": "intfloat/multilingual-e5-small",
+  "document_prefix": "passage: ",
+  "query_prefix": "query: ",
+  "built_at": "2026-03-27T17:27:40.805153+00:00",
+  "document_count": 3,
+  "chunk_count": 12,
+  "embedding_dimension": 384,
+  "chunk_size": 450,
+  "chunk_overlap": 80
+}

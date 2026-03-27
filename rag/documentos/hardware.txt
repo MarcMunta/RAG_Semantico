@@ -1,0 +1,5 @@
+Protocolo de reinicio de router:
+
+Desconectar alimentación 30 segundos.
+Esperar sincronización completa.
+Verificar luces de estado.

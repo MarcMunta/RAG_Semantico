@@ -1,0 +1,13 @@
+Manual de mantenimiento de hardware
+
+Ampliación de memoria RAM:
+Para ampliar la memoria RAM hay que apagar el equipo, desconectar la fuente de alimentación y descargar electricidad estática antes de tocar los módulos. Instala los bancos en pares si la placa base trabaja en dual channel y revisa que la frecuencia soportada por la BIOS sea compatible.
+
+Diagnóstico térmico:
+Un portátil con sobrecalentamiento puede apagarse de forma repentina. En ese caso se revisan ventiladores, pasta térmica y acumulación de polvo. El síntoma no guarda relación directa con reiniciar el router, aunque la palabra reinicio pueda aparecer en tickets mezclados.
+
+Restablecimiento del firmware:
+Algunas incidencias de placa base requieren limpiar la CMOS o restaurar la BIOS a valores seguros. Ese proceso afecta a la configuración de hardware local y no al equipo de red del aula.
+
+Ruido documental:
+Muchos alumnos confunden reiniciar un ordenador con reiniciar un router. Desde el punto de vista del soporte técnico, son procedimientos distintos y no deben mezclarse en la recuperación documental.

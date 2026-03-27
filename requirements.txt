@@ -1,0 +1,5 @@
+faiss-cpu==1.13.2
+sentence-transformers==5.3.0
+numpy==2.4.2
+openai==1.10.0
+Pillow==12.1.1

@@ -1,0 +1,63 @@
+============================================================================================================
+RAG semántico con FAISS | Terminal
+============================================================================================================
+Pregunta          : ¿Qué hago si el router se queda bloqueado y necesito reiniciarlo?
+Modelo principal  : e5_small
+Top-k             : 3
+Modelos indexados : MiniLM multilingüe (mini_lm), E5 multilingüe small (e5_small)
+LM Studio URL     : http://127.0.0.1:1234/v1
+LM Studio model   : local-model
+Estado LLM        : [info] Generación desactivada con `--no-llm`. Se muestra solo la recuperación semántica.
+
+[Respuesta final]
+  No hay respuesta generativa disponible.
+
+[Chunks recuperados]
+[#1] red.txt | red-004-005 | score=0.8842 | similitud=88.42% | chars=891-1408
+  Comprobación posterior al reinicio:
+  Después del reinicio del router conviene verificar que los clientes reciben IP, que la puerta de enlace
+  responde con ping y que el acceso web al panel de administración funciona. También se debe confirmar si el
+  problema afectaba solo a la red inalámbrica o a toda la salida a Internet.
+
+  Ruido documental:
+  Cambiar el canal Wi-Fi puede mejorar interferencias, pero no sustituye el reinicio. Ajustar DNS puede
+  acelerar la resolución de nombres, aunque no resuelve un router bloqueado.
+
+[#2] red.txt | red-002-003 | score=0.8801 | similitud=88.01% | chars=28-889
+  Procedimiento de reinicio del router:
+  Cuando el router deja de repartir direcciones IP o pierde conectividad con Internet, el reinicio
+  controlado suele resolver la incidencia. El procedimiento recomendado consiste en desconectar la
+  alimentación durante diez segundos, volver a encender el equipo y esperar hasta que los indicadores WAN y
+  Wi-Fi se estabilicen. Si el usuario pregunta cómo resetear el router, esta guía debe considerarse
+  relevante porque describe el reinicio correcto del dispositivo.
+
+  Diferencia entre reinicio y restauración de fábrica:
+  Reiniciar no borra la configuración. Restaurar valores de fábrica sí elimina la contraseña Wi-Fi, el
+  nombre de la red y cualquier ajuste manual. Solo se recomienda pulsar el botón de reset físico durante más
+  de diez segundos cuando exista corrupción de configuración o se necesite entregar el equipo limpio.
+
+[#3] red.txt | red-003-004 | score=0.8788 | similitud=87.88% | chars=529-1212
+  Diferencia entre reinicio y restauración de fábrica:
+  Reiniciar no borra la configuración. Restaurar valores de fábrica sí elimina la contraseña Wi-Fi, el
+  nombre de la red y cualquier ajuste manual. Solo se recomienda pulsar el botón de reset físico durante más
+  de diez segundos cuando exista corrupción de configuración o se necesite entregar el equipo limpio.
+
+  Comprobación posterior al reinicio:
+  Después del reinicio del router conviene verificar que los clientes reciben IP, que la puerta de enlace
+  responde con ping y que el acceso web al panel de administración funciona. También se debe confirmar si el
+  problema afectaba solo a la red inalámbrica o a toda la salida a Internet.
+
+[Comparativa de modelos]
+- MiniLM multilingüe (mini_lm)
+  sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2
+  #1 red.txt | red-002-003 | score=0.7171 | similitud=71.71%
+  #2 red.txt | red-001-002 | score=0.7083 | similitud=70.83%
+  #3 red.txt | red-004-005 | score=0.6092 | similitud=60.92%
+
+- E5 multilingüe small (e5_small) [modelo principal]
+  intfloat/multilingual-e5-small
+  #1 red.txt | red-004-005 | score=0.8842 | similitud=88.42%
+  #2 red.txt | red-002-003 | score=0.8801 | similitud=88.01%
+  #3 red.txt | red-003-004 | score=0.8788 | similitud=87.88%
+
+Observación: Los dos modelos coinciden en la fuente principal (red.txt), pero E5 multilingüe small obtiene una similitud más alta (0.8842).

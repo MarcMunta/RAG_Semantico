@@ -1,0 +1,16 @@
+[stderr]
+test_execute_query_with_results_and_comparison (tests.test_rag_faiss.CliAppTests.test_execute_query_with_results_and_comparison) ... ok
+test_execute_query_without_indexes_shows_hint (tests.test_rag_faiss.CliAppTests.test_execute_query_without_indexes_shows_hint) ... ok
+test_format_output_contains_chunks_and_comparison (tests.test_rag_faiss.CliAppTests.test_format_output_contains_chunks_and_comparison) ... ok
+test_list_models_prints_built_models (tests.test_rag_faiss.CliAppTests.test_list_models_prints_built_models) ... ok
+test_chunk_document_generates_overlap (tests.test_rag_faiss.RagFaissUnitTests.test_chunk_document_generates_overlap) ... ok
+test_prompt_builder_contains_context_and_question (tests.test_rag_faiss.RagFaissUnitTests.test_prompt_builder_contains_context_and_question) ... ok
+test_save_load_and_search_index_bundle (tests.test_rag_faiss.RagFaissUnitTests.test_save_load_and_search_index_bundle) ... <frozen importlib._bootstrap>:491: DeprecationWarning: builtin type SwigPyPacked has no __module__ attribute
+<frozen importlib._bootstrap>:491: DeprecationWarning: builtin type SwigPyObject has no __module__ attribute
+<frozen importlib._bootstrap>:491: DeprecationWarning: builtin type swigvarlink has no __module__ attribute
+ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.055s
+
+OK

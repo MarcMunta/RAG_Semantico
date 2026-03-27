@@ -1,0 +1,21 @@
+=== BLOQUE 3Bis | Construcción del índice FAISS ===
+Carpeta del proyecto: D:\Cole\GitHub\Cole\Pythone\RAG_Semantico
+Chunk size: 450 | Chunk overlap: 80
+
+[1/4] Documentos cargados: 3
+  - hardware.txt (1082 caracteres)
+  - red.txt (1408 caracteres)
+  - servidores.txt (1083 caracteres)
+[2/4] Chunks generados: 12
+
+[3.1] Generando embeddings con MiniLM multilingüe (sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2)
+      Índice guardado en: D:\Cole\GitHub\Cole\Pythone\RAG_Semantico\index\mini_lm\faiss.index
+
+[3.2] Generando embeddings con E5 multilingüe small (intfloat/multilingual-e5-small)
+      Índice guardado en: D:\Cole\GitHub\Cole\Pythone\RAG_Semantico\index\e5_small\faiss.index
+
+[4/4] Construcción completada
+Manifest guardado en: D:\Cole\GitHub\Cole\Pythone\RAG_Semantico\index\manifest.json
+Modelos indexados:
+  - mini_lm -> sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2
+  - e5_small -> intfloat/multilingual-e5-small

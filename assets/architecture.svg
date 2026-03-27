@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="820" viewBox="0 0 1400 820" fill="none">
+  <rect width="1400" height="820" rx="36" fill="#F5EFE3"/>
+  <defs>
+    <filter id="shadow" x="0" y="0" width="200%" height="200%">
+      <feDropShadow dx="0" dy="16" stdDeviation="18" flood-color="#6C584C" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <text x="80" y="100" fill="#1F1B17" font-family="Segoe UI, Arial, sans-serif" font-size="48" font-weight="700">
+    Arquitectura del RAG semántico con FAISS
+  </text>
+  <text x="80" y="148" fill="#6D665E" font-family="Segoe UI, Arial, sans-serif" font-size="24">
+    Separación clara entre indexación offline, recuperación semántica y generación final.
+  </text>
+
+  <g filter="url(#shadow)">
+    <rect x="80" y="210" width="360" height="460" rx="30" fill="#FFFDF7" stroke="#D0C5B8"/>
+    <rect x="520" y="210" width="360" height="460" rx="30" fill="#FFFDF7" stroke="#D0C5B8"/>
+    <rect x="960" y="210" width="360" height="460" rx="30" fill="#FFFDF7" stroke="#D0C5B8"/>
+  </g>
+
+  <text x="118" y="270" fill="#0F766E" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700">Fase offline</text>
+  <text x="558" y="270" fill="#0F766E" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700">Fase online</text>
+  <text x="998" y="270" fill="#0F766E" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700">Salida visible</text>
+
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="24" fill="#1F1B17">
+    <text x="118" y="340">1. Documentos TXT</text>
+    <text x="118" y="408">2. Chunking con solape</text>
+    <text x="118" y="476">3. Embeddings normalizados</text>
+    <text x="118" y="544">4. Índice FAISS por modelo</text>
+    <text x="118" y="612">5. Manifest y metadatos</text>
+
+    <text x="558" y="340">1. Pregunta del usuario</text>
+    <text x="558" y="408">2. Embedding de consulta</text>
+    <text x="558" y="476">3. Top-k chunks más cercanos</text>
+    <text x="558" y="544">4. Prompt con contexto</text>
+    <text x="558" y="612">5. Llamada a LM Studio</text>
+
+    <text x="998" y="340">Respuesta final</text>
+    <text x="998" y="408">Chunks usados</text>
+    <text x="998" y="476">Similitudes por chunk</text>
+    <text x="998" y="544">Comparativa MiniLM vs E5</text>
+    <text x="998" y="612">Explicación didáctica</text>
+  </g>
+
+  <path d="M442 440H518" stroke="#0F766E" stroke-width="10" stroke-linecap="round"/>
+  <path d="M882 440H958" stroke="#0F766E" stroke-width="10" stroke-linecap="round"/>
+  <path d="M494 416L518 440L494 464" stroke="#0F766E" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M934 416L958 440L934 464" stroke="#0F766E" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <text x="82" y="742" fill="#6D665E" font-family="Segoe UI, Arial, sans-serif" font-size="22">
+    Idea clave: FAISS recupera, el LLM redacta y la app coordina todo el flujo.
+  </text>
+</svg>

@@ -1,0 +1,47 @@
+============================================================================================================
+RAG semántico con FAISS | Terminal
+============================================================================================================
+Pregunta          : ¿Cómo reseteo el router?
+Modelo principal  : mini_lm
+Top-k             : 3
+Modelos indexados : MiniLM multilingüe (mini_lm), E5 multilingüe small (e5_small)
+LM Studio URL     : http://127.0.0.1:1234/v1
+LM Studio model   : local-model
+Estado LLM        : [info] Generación desactivada con `--no-llm`. Se muestra solo la recuperación semántica.
+
+[Respuesta final]
+  No hay respuesta generativa disponible.
+
+[Chunks recuperados]
+[#1] red.txt | red-002-003 | score=0.7205 | similitud=72.05% | chars=28-889
+  Procedimiento de reinicio del router:
+  Cuando el router deja de repartir direcciones IP o pierde conectividad con Internet, el reinicio
+  controlado suele resolver la incidencia. El procedimiento recomendado consiste en desconectar la
+  alimentación durante diez segundos, volver a encender el equipo y esperar hasta que los indicadores WAN y
+  Wi-Fi se estabilicen. Si el usuario pregunta cómo resetear el router, esta guía debe considerarse
+  relevante porque describe el reinicio correcto del dispositivo.
+
+  Diferencia entre reinicio y restauración de fábrica:
+  Reiniciar no borra la configuración. Restaurar valores de fábrica sí elimina la contraseña Wi-Fi, el
+  nombre de la red y cualquier ajuste manual. Solo se recomienda pulsar el botón de reset físico durante más
+  de diez segundos cuando exista corrupción de configuración o se necesite entregar el equipo limpio.
+
+[#2] red.txt | red-001-002 | score=0.6898 | similitud=68.98% | chars=0-527
+  Guía de red y conectividad
+
+  Procedimiento de reinicio del router:
+  Cuando el router deja de repartir direcciones IP o pierde conectividad con Internet, el reinicio
+  controlado suele resolver la incidencia. El procedimiento recomendado consiste en desconectar la
+  alimentación durante diez segundos, volver a encender el equipo y esperar hasta que los indicadores WAN y
+  Wi-Fi se estabilicen. Si el usuario pregunta cómo resetear el router, esta guía debe considerarse
+  relevante porque describe el reinicio correcto del dispositivo.
+
+[#3] red.txt | red-004-005 | score=0.5473 | similitud=54.73% | chars=891-1408
+  Comprobación posterior al reinicio:
+  Después del reinicio del router conviene verificar que los clientes reciben IP, que la puerta de enlace
+  responde con ping y que el acceso web al panel de administración funciona. También se debe confirmar si el
+  problema afectaba solo a la red inalámbrica o a toda la salida a Internet.
+
+  Ruido documental:
+  Cambiar el canal Wi-Fi puede mejorar interferencias, pero no sustituye el reinicio. Ajustar DNS puede
+  acelerar la resolución de nombres, aunque no resuelve un router bloqueado.

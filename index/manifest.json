@@ -1,0 +1,31 @@
+{
+  "project": "RAG semántico con FAISS",
+  "built_at": "2026-03-27T17:27:28.776330+00:00",
+  "chunk_config": {
+    "chunk_size": 450,
+    "chunk_overlap": 80
+  },
+  "documents": [
+    "hardware.txt",
+    "red.txt",
+    "servidores.txt"
+  ],
+  "models": [
+    {
+      "alias": "mini_lm",
+      "label": "MiniLM multilingüe",
+      "model_name": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+      "index_path": "index\\mini_lm\\faiss.index",
+      "chunks_path": "index\\mini_lm\\chunks.json",
+      "meta_path": "index\\mini_lm\\meta.json"
+    },
+    {
+      "alias": "e5_small",
+      "label": "E5 multilingüe small",
+      "model_name": "intfloat/multilingual-e5-small",
+      "index_path": "index\\e5_small\\faiss.index",
+      "chunks_path": "index\\e5_small\\chunks.json",
+      "meta_path": "index\\e5_small\\meta.json"
+    }
+  ]
+}
